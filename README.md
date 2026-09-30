@@ -1,5 +1,8 @@
 # Einfaches Kontaktformular
 
+> ab 19.06.2024 keine Änderungen mehr - aktueller Freeze-Zustand und keine weitere Bearbeitung
+
+
 Dieses Projekt stellt ein einfaches Kontaktformular bereit, das PHP, CSS, HTML und JavaScript verwendet, um Benutzern das Senden von Nachrichten zu ermöglichen.
 
 ## Funktionen
