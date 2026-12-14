@@ -1,9 +1,12 @@
-# Einfaches Kontaktformular
+# Kontaktformular mit PHP und JavaScript
 
-> ab 19.06.2024 keine Änderungen mehr - aktueller Freeze-Zustand und keine weitere Bearbeitung
+> **Pflegestatus** · Die Projektpflege ruht seit dem 19.06.2024.
 
+PHP-Kontaktformular mit E-Mail-Versand, JSON-Konfiguration, Rechenaufgabe und Hell-Dunkel-Modus. Beispiel mit HTML, CSS und JavaScript.
 
-Dieses Projekt stellt ein einfaches Kontaktformular bereit, das PHP, CSS, HTML und JavaScript verwendet, um Benutzern das Senden von Nachrichten zu ermöglichen.
+**English** · A PHP contact form example with mail handling, a simple arithmetic challenge and a light or dark theme. The German README describes configuration.
+
+[Formular](index.php) · [Versandlogik](helpers/sendMail.php) · [Mail-Hilfsklasse](helpers/SimpleMail.php) · [llms.txt](llms.txt)
 
 ## Funktionen
 

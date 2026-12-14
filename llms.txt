@@ -1,0 +1,19 @@
+# Kontaktformular mit PHP und JavaScript
+
+> PHP-Kontaktformular mit E-Mail-Versand, JSON-Konfiguration, Rechenaufgabe und Hell-Dunkel-Modus. Beispiel mit HTML, CSS und JavaScript.
+
+A PHP contact form example with mail handling, a simple arithmetic challenge and a light or dark theme. The German README describes configuration.
+
+Die Projektpflege ruht seit dem 19.06.2024.
+
+## Einstieg
+
+- [Projektübersicht](https://raw.githubusercontent.com/adrianweidig/Kontaktformular/main/README.md)
+- [Formular](https://raw.githubusercontent.com/adrianweidig/Kontaktformular/main/index.php)
+- [Versandlogik](https://raw.githubusercontent.com/adrianweidig/Kontaktformular/main/helpers/sendMail.php)
+- [Mail-Hilfsklasse](https://raw.githubusercontent.com/adrianweidig/Kontaktformular/main/helpers/SimpleMail.php)
+- [Darstellung](https://github.com/adrianweidig/Kontaktformular/tree/main/style)
+
+## Projekthinweise
+
+- [Lizenz](https://raw.githubusercontent.com/adrianweidig/Kontaktformular/main/LICENSE)
